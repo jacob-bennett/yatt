@@ -1,0 +1,31 @@
+{
+  "name": "yatt",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "Jacob Bennett <jacob@jacobbennett.tech>",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "run": "npm run typecheck && tsx src/main.ts",
+    "test": "npm run typecheck && tsx --test ./test/**/*",
+    "test:coverage": "npm run typecheck && tsx --experimental-test-coverage --test ./test/**/*",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "25.2.3",
+    "eslint": "10.0.0",
+    "eslint-config-prettier": "10.1.8",
+    "husky": "9.1.7",
+    "prettier": "3.8.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.56.0"
+  }
+}

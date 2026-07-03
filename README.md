@@ -5,8 +5,8 @@ An opinionated, minimal, modern TypeScript starter template.
 ## Features
 
 - Reduce supply chain risk with a `.npmrc` preconfigured with `ignore-scripts` and `min-release-age` enabled
+- Test without extra tooling using the [built-in Node.js test runner](https://nodejs.org/api/test.html)
 - [Run TypeScript](https://nodejs.org/learn/typescript/run-natively) directly in Node.js using native type stripping (`erasableSyntaxOnly` enabled to enforce compatibility)
-- Test without extra tooling using the [built-in Node.js test runner](https://nodejs.org/api/test.html) (Node.js 20+)
 - ESLint & Prettier preconfigured
 - Husky pre-commit configured to lint, format & test
 - Strict type checking on run and test
@@ -14,7 +14,11 @@ An opinionated, minimal, modern TypeScript starter template.
 
 ## Setup
 
-Due to `ignore-scripts` being enabled in the project `.npmrc`, you'll need to run `npm run prepare` manually to enable Husky.
+Because `ignore-scripts` is enabled in the project's `.npmrc`, you'll need to run `npm run prepare` to enable Husky pre-commit hooks.
+
+## Requirements
+
+To run TypeScript with Node.js, you'll need to be running Node.js v22.18.0 or later.
 
 ## Contact
 

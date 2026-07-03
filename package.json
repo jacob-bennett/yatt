@@ -5,6 +5,9 @@
   "license": "MIT",
   "author": "Jacob Bennett <jacob@jacobbennett.tech>",
   "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "main": "dist/main.js",
   "scripts": {
     "run": "npm run typecheck && node src/main.ts",

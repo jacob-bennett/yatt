@@ -12,9 +12,10 @@
     "test:coverage": "npm run typecheck && node --experimental-test-coverage --test ./test/**/*",
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
+    "lint": "eslint . --fix",
+    "lint:check": "eslint .",
     "format": "prettier . --write",
+    "format:check": "prettier . --check",
     "prepare": "husky"
   },
   "devDependencies": {

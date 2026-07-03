@@ -13,6 +13,7 @@ An opinionated, minimal, modern TypeScript starter template.
 - Pinned dependencies to reduce supply chain risk
 
 ## Setup
+
 Due to `ignore-scripts` being enabled in the project `.npmrc`, you'll need to run `npm run prepare` manually to enable Husky.
 
 ## Contact

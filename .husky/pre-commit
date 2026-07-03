@@ -1,4 +1,4 @@
-npm run lint --fix \
+npm run lint:check \
+    && npm run format:check \
     && npm run typecheck \
-    && npm run format \
     && npm run test

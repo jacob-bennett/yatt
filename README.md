@@ -20,7 +20,7 @@ Because `ignore-scripts` is enabled in the project's `.npmrc`, you'll need to ru
 
 To run TypeScript with Node.js, you'll need to be running Node.js v22.18.0 or later.
 
-The [`erasableSyntaxOnly`](https://www.typescriptlang.org/tsconfig/#erasableSyntaxOnly) setting disallows a handful of TypeScript features that are not part of the Node.js runtime, such as enums and namespaces. This keeps the code compatible with the Node.js runtime via type stripping.
+The [`erasableSyntaxOnly`](https://www.typescriptlang.org/tsconfig/#erasableSyntaxOnly) setting disallows a handful of TypeScript features that are not part of the Node.js runtime, such as enums and namespaces.
 
 ## Contact
 

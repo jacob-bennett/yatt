@@ -8,6 +8,7 @@
     "sourceMap": true,
     "lib": ["ES2024"],
     "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
     "rewriteRelativeImportExtensions": true
     // "declaration": true, Enable when publishing a library.
     // "declarationMap": true, Enable when publishing a library.
